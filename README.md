@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>Hi there, I'm R Sashank 👋</h1>
-  <p><strong>B.Tech CSE (Data Science) • AI/ML & Data Analytics • Full-Stack & Embedded Systems Builder</strong></p>
+  <h1>Hi there, I'm R. Sashank 👋</h1>
+  <p><strong>B.Tech CSE (Data Science) • Intelligent Systems, Autonomous Robotics & Full-Stack Builder</strong></p>
   
   <p>
     <a href="https://github.com/Sashank07331">
@@ -12,48 +12,49 @@
     <a href="https://leetcode.com/u/sashank99">
       <img src="https://img.shields.io/badge/LeetCode-sashank99-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
     </a>
+    <a href="mailto:rokkamsashank27@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    </a>
   </p>
 </div>
 
 ---
 
 ### 🚀 About Me
-I am a second-year Computer Science & Engineering (Data Science) undergraduate at **ITER, Siksha 'O' Anusandhan University** and an Associate Member of the **SOA ACM Student Chapter**. I focus on building practical AI systems, data analytics workflows, full-stack applications, and embedded hardware prototypes.
+I am a Computer Science & Engineering undergraduate at **ITER, Siksha 'O' Anusandhan University (2024–2028)** specializing in **Data Science** (`9.85 CGPA`). Passionate about building intelligent systems—ranging from autonomous robotics and artificial intelligence to data-driven web applications—backed by a strong foundation in **Java**, **Python**, and **Data Structures & Algorithms**.
 
-- 📊 **Current Focus:** Building data analytics & visualization workflows in **Python** and **Tableau**, alongside full-stack TypeScript and embedded systems projects.
-- 🏆 **Hackathons:** Active builder across national and collegiate hackathons (**Smart India Hackathon**, **Techgium**, **Odisha AI Hackathon**, **PayPal AI Hackathon**).
-- 💡 **Interests:** Applied machine learning, AI-IoT systems, embedded robotics, and web/mobile development.
+- 🧠 **Core Focus:** Data Structures & Algorithms, Object-Oriented Programming, AI-driven applications, and microcontroller-based robotics.
+- 🏆 **Competitions & Hackathons:** Built projects for **Innovate Odisha 3.0**, **NIRMAN 6.0 (Silicon University)**, and **Tata Imagination Challenge**.
+- 🌱 **Currently Exploring:** Full-stack web development with React & TypeScript, applied data analysis in Python, and embedded control systems.
 
 ---
 
 ### 🛠️ Tech Stack
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2F%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Data Science, AI & Hardware**
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+**Frameworks, Hardware & Tools**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-**Tools & Platforms**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 ---
 
 ### 📌 Featured Projects
-- **🎙️ [Trust Shield](https://github.com/Sashank07331/trust_shield):** Web and Android application featuring voice recording and automated speech transcription workflows.
-- **🌊 [Odisha AI](https://github.com/Sashank07331/odishaai):** TypeScript-based AI & IoT analytics platform developed for regional environmental and infrastructure monitoring.
-- **🤖 [Autonomous Line Follower](https://github.com/Sashank07331/line_follower):** Embedded C++ PID control system built on Arduino Nano with a QTR-8RC sensor array and TB6612FNG motor driver.
-- **🎮 [TypeScript RPG](https://github.com/Sashank07331/rpg):** Modular web-based role-playing game built in TypeScript.
+- **🛡️ [TrustShield (`trust_shield`)](https://github.com/Sashank07331/trust_shield):** Fraud detection and prevention web app built with React.js and Vite featuring transaction risk-scoring, UPI payment verification, QR code scanning, and community scam reporting.
+- **🤖 [Autonomous Line Follower (`line_follower`)](https://github.com/Sashank07331/line_follower):** Real-time C++ control system engineered on Arduino and IR sensors to navigate complex tracks with dynamic motor speed adjustment (showcased at NIRMAN 6.0).
+- **🧶 [Artisan-First Digital Marketplace (`odishaai`)](https://github.com/Sashank07331/odishaai):** Innovate Odisha 3.0 project connecting rural artisans, weavers, and Self-Help Groups directly to buyers with product authenticity verification and end-to-end order tracking.
+- **🎮 [TypeScript RPG (`rpg`)](https://github.com/Sashank07331/rpg):** Modular web-based role-playing game built in TypeScript.
 
 ---
 
