@@ -1,6 +1,13 @@
 <div align="center">
-  <h1>R. Sashank</h1>
-  <p>B.Tech CSE (Data Science) • Intelligent Systems, Autonomous Robotics & Full-Stack Builder</p>
+  <!-- Animated Wave Banner with Name -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=R.%20Sashank&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20(Data%20Science)%20%E2%80%A2%20ITER%2C%20SOA%20University&descAlignY=58&descSize=18" width="100%" alt="R. Sashank Banner" />
+
+  <!-- Animated Typing Intro -->
+  <a href="https://github.com/Sashank07331">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=700&lines=Data+Science+%26+Machine+Learning+Enthusiast;Building+Intelligent+Systems+%26+Data-Driven+Apps;Autonomous+Robotics+%26+Full-Stack+Web+Developer;Java+%7C+Python+%7C+C%2B%2B+%7C+React+%26+TypeScript" alt="Typing SVG" />
+  </a>
+
+  <br />
 
   <p>
     <a href="https://www.linkedin.com/in/r-sashank-8387ba388">
@@ -18,7 +25,7 @@
 ---
 
 ### About
-Computer Science & Engineering undergraduate at **ITER, Siksha 'O' Anusandhan University** (`9.85 CGPA`) specializing in **Data Science**. I build autonomous robotics, fraud-prevention web tools, and data-driven applications backed by **Java**, **Python**, and **DSA**.
+Computer Science & Engineering undergraduate at **ITER, Siksha 'O' Anusandhan University** (`9.85 CGPA`) specializing in **Data Science**. I build data-driven applications, autonomous robotics, and fraud-prevention web tools backed by **Java**, **Python**, and **Data Structures & Algorithms**.
 
 ---
 
@@ -72,6 +79,17 @@ Computer Science & Engineering undergraduate at **ITER, Siksha 'O' Anusandhan Un
     </td>
   </tr>
 </table>
+
+---
+
+### Contribution Activity
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sashank07331/Sashank07331/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sashank07331/Sashank07331/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Sashank07331/Sashank07331/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
 
 ---
 
